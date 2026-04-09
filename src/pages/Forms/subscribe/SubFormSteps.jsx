@@ -27,34 +27,34 @@ export function Step1({formData, setFormData}) {
     return (
         <div className='step-card'>
             <div className='card-header'>
-                <h3 className='title'>Personal info</h3>
-                <p className='subtitle'>Please provide your name, email address, and phone number.</p>
+                <h3 className='title'>Qualification</h3>
+                <p className='subtitle'>Identifier la nature de la demande</p>
             </div>
             <div className='info'>
-                <label className='label' htmlFor='name'>Name</label>
+                <label className='label' htmlFor='name'>Sujet</label>
                 <input 
                     type='text' 
                     id='name'
                     className='input'
-                    placeholder="e.g. Stephen king"
+                    placeholder="Nom de la tâche..."
                     value={formData.name}
                     onChange={(e) => {setFormData({...formData, name: e.target.value})}} />
 
-                <label className='label' htmlFor='email'>Email Address</label>
+                <label className='label' htmlFor='email'>Filière</label>
                 <input 
                     type='email'
                     id='email'
                     className='input'
-                    placeholder="e.g. stephenking@lorem.com"
+                    placeholder="Alkorshop..."
                     value={formData.email}
                     onChange={(e) => {setFormData({...formData, email: e.target.value})}} />
 
-                <label className='label' htmlFor='phone'>Phone Number</label>
+                <label className='label' htmlFor='phone'>Type de visuel</label>
                 <input 
                     type='tel' 
                     id='phone'
                     className='input'
-                    placeholder="e.g. +1 234 567 890"
+                    placeholder="Visuels & régie..."
                     value={formData.phone}
                     onChange={(e) => {setFormData({...formData, phone: e.target.value})}} />
             </div>
@@ -82,8 +82,8 @@ export function Step2({planArray, formData, setFormData}) {
     return (
         <div className='step-card'>
             <div className='card-header'>
-                <h3 className='title'>Select your plan</h3>
-                <p className='subtitle'>You have the option of monthly or yearly billing.</p>
+                <h3 className='title'>Informations Éssentielles</h3>
+                <p className='subtitle'>Encore plus d'info...</p>
             </div>
             <div className='plans'>
                 {planArray.map((p) => (

@@ -389,6 +389,7 @@ ul {
 }
 #Sub-form .registration-steps .step {
   display: flex;
+  width: 265px;
   gap: 1rem;
 }
 #Sub-form .registration-steps .step .step-details {
